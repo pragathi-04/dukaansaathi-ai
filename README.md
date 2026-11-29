@@ -119,13 +119,16 @@ Example transaction request:
 DukaanSaathi AI aims to simplify digital bookkeeping for local shopkeepers by combining accessible technology, multilingual voice interaction, and centralized transaction management.
 <img width="1127" height="762" alt="image" src="https://github.com/user-attachments/assets/a80ac8fe-08a9-463f-808e-0a01e271ab35" />
 
+---
+
+## 🏗️ System Architecture
+
+The following diagram illustrates the architecture of DukaanSaathi AI.
+
+![DukaanSaathi AI Architecture](DukaanSaathi%20AI%20Architecture%20Infographic.png)
 
 ## 👩‍💻 Developer
 
 **Pragathi Gubba**
 
 GitHub: [@pragathi-04](https://github.com/pragathi-04)
-
-## 📌 Project Status
-
-Under development – CodeX Round 2.
